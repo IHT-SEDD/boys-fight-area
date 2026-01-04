@@ -1,2 +1,2 @@
 *.sqlite*
-database/backup/
+/database/backup/

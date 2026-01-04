@@ -10,11 +10,9 @@
 
    <!-- Section 2 :begin -->
    <div class="flex items-center">
-    <h1 class="text-sm lg:text-md font-medium italic text-black">
-     Byon Combat is committed to fostering growth within the combat sports community, offering fans exhilarating
-     experiences and unparalleled access to the thrill of live competition.As we continue to evolve, our goal remains
-     steadfast:
-    </h1>
+    <h1 class="text-sm lg:text-md font-medium italic text-black">Lorem ipsum, dolor sit amet consectetur adipisicing
+     elit. Quia reprehenderit eius aliquam earum nemo officia. Ab quia corrupti ipsa. Fugiat quas sint ducimus
+     repellendus similique voluptate reprehenderit totam, exercitationem sit.</h1>
    </div>
    <!-- Section 2 :end -->
   </div>
@@ -29,12 +27,14 @@
      <h1 class="text-lg font-semibold text-black mb-3">Pages</h1>
      <ul class="flex flex-col gap-3">
       <li>
-       <a href="{{ '/' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="{{ '/' }}"
+        class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         Home
        </a>
       </li>
       <li>
-       <a href="{{ '/event' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="{{ '/event' }}"
+        class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         Events
        </a>
       </li>
@@ -58,12 +58,14 @@
      <h1 class="text-lg font-semibold text-black mb-3">Contact</h1>
      <ul class="flex flex-col gap-3">
       <li>
-       <a href="{{ '/' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="{{ '/' }}"
+        class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         OFFICIAL@BOYSFIGHTAREA.COM
        </a>
       </li>
       <li>
-       <a href="{{ '/event' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="{{ '/event' }}"
+        class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         INDONESIA
        </a>
       </li>
@@ -75,17 +77,18 @@
      <h1 class="text-lg font-semibold text-black mb-3">SOCIAL MEDIA</h1>
      <ul class="flex flex-col gap-3">
       <li>
-       <a href="{{ '/' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="{{ url('https://www.instagram.com/boysfightarea/') }}"
+        class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         INSTAGRAM
        </a>
       </li>
       <li>
-       <a href="{{ '/event' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="#" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         YOUTUBE
        </a>
       </li>
       <li>
-       <a href="{{ '/event' }}" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
+       <a href="#" class="text-xs lg:text-sm font-medium text-black hover:border-venetian-red hover:border-b-2 pb-1">
         TIKTOK
        </a>
       </li>

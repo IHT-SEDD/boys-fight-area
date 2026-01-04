@@ -1,7 +1,7 @@
 <x-app-layout>
  {{-- Hero image --}}
  <div class="hidden sm:block 3xl:min-h-screen">
-  <img src="{{ asset('assets/images/demo-hero.png') }}" class="w-full object-contain 3xl:object-cover" />
+  <img src="{{ asset('assets/images/bfa-backdrop.jpg') }}" class="w-full object-contain 3xl:object-cover" />
  </div>
 
  {{-- Swiper --}}
@@ -19,7 +19,7 @@
  {{-- Buy ticket button --}}
  <div class="w-full flex items-center justify-center py-8">
   <a href="#"
-   class="px-4 py-2 font-semibold uppercase text-xl text-black bg-white hover:text-white hover:bg-venetian-red hover:outline-venetian-red hover:outline-offset-2 hover:outline transition-colors duration-200 flex items-center justify-center gap-3">
+   class="button-default px-4 py-2 text-black bg-white hover:bg-yellow-rose hover:outline-yellow-rose hover:outline-offset-2 hover:outline">
    Buy ticket!
    <x-heroicon-s-chevron-right class="w-5 h-5" />
   </a>

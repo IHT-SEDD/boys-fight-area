@@ -1,6 +1,9 @@
 export default {
     "blinking-blue": "#002fff",
     "venetian-red": "#CF0A0A",
+    "yellow-rose": "#fff100",
+    "titanium-yellow": "#f4e600",
+    "mustard-yellow": "#CBC100",
     snow: "#FBF9FA",
     cultured: "#f7f3f5",
     "bright-gray": "#efe7eb",
@@ -8,4 +11,6 @@ export default {
     "davy-gray": "#525252",
     "outer-space": "#444444",
     "dark-charcoal": "#323232",
+    "rich-black": "#010804",
+    "vanta-black": "#030100",
 };

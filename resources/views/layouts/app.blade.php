@@ -15,22 +15,25 @@
 </head>
 
 <body class="font-sans antialiased">
-    <div class="min-h-screen bg-black">
+    <div class="min-h-screen bg-vanta-black">
         <div class="fixed w-full left-0 top-0 z-50 pb-4" id="navWrapper">
             @include('layouts.navigation')
         </div>
 
         <!-- Page Content -->
-        <main class="pt-20 w-full mx-auto">
+        <main class="pt-10 w-full mx-auto">
+            <x-loading />
             {{ $slot }}
         </main>
-
-        <footer class="mt-auto">
-            @include('layouts.footer')
-        </footer>
     </div>
 
+    <footer class="mt-auto">
+        @include('layouts.footer')
+    </footer>
+
     <!-- Scripts JS :begin -->
+    <script src="{{ asset('assets/js/vendors/jquery/jquery-3.7.1.min.js') }}"></script>
+    <script src="{{ asset('assets/js/loading.js') }}"></script>
     <script>
         document.addEventListener("DOMContentLoaded", () => {
         const nav = document.getElementById('navWrapper');

@@ -3,10 +3,10 @@
 }
 .nav-link {
     @apply inline-flex items-center px-2 pt-1 border-b-2 border-transparent text-sm font-medium uppercase leading-5 text-sonic-silver
-hover:text-white hover:border-venetian-red transition duration-150 ease-in-out;
+hover:text-white hover:border-yellow-rose transition duration-150 ease-in-out;
 }
 .nav-link-active {
-    @apply inline-flex items-center px-2 pt-1 border-b-2 border-venetian-red text-sm font-medium uppercase leading-5 text-white transition
+    @apply inline-flex items-center px-2 pt-1 border-b-2 border-yellow-rose text-sm font-medium uppercase leading-5 text-white transition
 duration-150 ease-in-out;
 }
 
@@ -16,5 +16,34 @@ duration-150 ease-in-out;
 }
 
 .swiper-pagination-bullet {
-    @apply bg-venetian-red !important;
+    @apply bg-yellow-rose !important;
+}
+
+.button-default {
+    @apply font-semibold uppercase text-xl transition-colors duration-200 flex items-center justify-center gap-3;
+}
+
+.fighter-name {
+    @apply text-xs sm:text-sm md:text-base lg:text-2xl font-semibold text-white;
+}
+.fighter-nickname-blue {
+    @apply text-xs sm:text-sm md:text-base lg:text-xl font-semibold text-blinking-blue font-mono;
+}
+.fighter-nickname-red {
+    @apply text-xs sm:text-sm md:text-base lg:text-xl font-semibold text-venetian-red font-mono;
+}
+.vs-text {
+    @apply text-white text-xs sm:text-sm md:text-base lg:text-2xl font-semibold px-10 lg:px-20;
+}
+.title-bout-text {
+    @apply text-black text-xs sm:text-sm md:text-base lg:text-2xl font-semibold text-nowrap;
+}
+.fight-division {
+    @apply text-white text-base lg:text-xl font-bold;
+}
+.weight-division {
+    @apply text-white text-base lg:text-xl font-medium font-mono;
+}
+.fighter-country {
+    @apply text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-black uppercase;
 }
